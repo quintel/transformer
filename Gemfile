@@ -11,7 +11,7 @@ git_source(:github) do |repo_name|
   "https://github.com/#{repo_name}.git"
 end
 
-gem 'atlas',    ref: '7e93296', github: 'quintel/atlas'
+gem 'atlas',    ref: 'd86dc99', github: 'quintel/atlas'
 gem 'refinery', ref: '36b8e34', github: 'quintel/refinery'
 gem 'rubel',    ref: '9fe7010', github: 'quintel/rubel'
 
